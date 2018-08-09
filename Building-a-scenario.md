@@ -21,9 +21,9 @@ There you can also find the generated populations by Kirill Müller. The directo
 ## Making the config
 Copy the baseline_scenario-0.0.1-SNAPSHOT-release.zip to the server and unzip.
 
-Start by running MakeSwitzerlandScenarioConfig and give as an argument the json file (ex. switzerland_make_config.json) you want to output. Type something like:
+Start by running MakeSwitzerlandScenarioConfig and give as an argument the json file (ex. switzerland_make_config.json) you want to output. Type something like (replacing java by path_to_downloaded_java_folder/bin/java):
 
-`path/to/java/jdk1.8.0_181/bin/java -cp baseline_scenario-0.0.1-SNAPSHOT/baseline_scenario-0.0.1-SNAPSHOT.jar:baseline_scenario-0.0.1-SNAPSHOT/libs/* ch.ethz.matsim.baseline_scenario.MakeSwitzerlandScenarioConfig switzerland_make_config.json`
+`java -cp baseline_scenario-0.0.1-SNAPSHOT/baseline_scenario-0.0.1-SNAPSHOT.jar:baseline_scenario-0.0.1-SNAPSHOT/libs/* ch.ethz.matsim.baseline_scenario.MakeSwitzerlandScenarioConfig switzerland_make_config.json`
 
 and you should get a file like this:
 
