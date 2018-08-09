@@ -35,8 +35,10 @@ and you should get a default file like this:
   "numberOfThreads" : 0,  
   "prefix" : "switzerland_",  
   "performIterativeLocationChoice" : false  
-}
+} 
 
+## Making the scenario
+To actually make a scenario, you will need to modify the json file you just created.
 If you want to e.g. generate a 1% scenario, replace the default values to something like this:
 
 {  
@@ -47,9 +49,7 @@ If you want to e.g. generate a 1% scenario, replace the default values to someth
   "numberOfThreads" : 0,  
   "prefix" : "switzerland_",  
   "performIterativeLocationChoice" : false  
-}  
-
-## Making the scenario
+} 
 
 Now run MakeSwitzerlandScenario and give as an argument the json file you just modified:
 
