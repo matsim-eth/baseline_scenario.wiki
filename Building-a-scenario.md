@@ -36,3 +36,15 @@ and you should get a file like this:
   "prefix" : "switzerland_",  
   "performIterativeLocationChoice" : false  
 }
+
+If you want to e.g. generate a 1% scenario, replace the default values to something like this:
+
+{  
+  "inputPath" : /nas/ivtmatsim/scenario/raw_input,  
+  "outputPath" : switzerland_1pct,  
+  "inputDownsampling" : 100.0,  
+  "outputScenarioScale" : 0.1,  
+  "numberOfThreads" : 0,  
+  "prefix" : "switzerland_",  
+  "performIterativeLocationChoice" : false  
+}  
