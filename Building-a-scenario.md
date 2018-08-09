@@ -39,12 +39,12 @@ and you should get a default file like this:
 
 ## Making the scenario
 To actually make a scenario, you will need to modify the json file you just created.
-If you want to e.g. generate a 1% scenario, replace the default values to something like this:
+If you want to e.g. generate a 10% scenario, replace the default values to something like this:
 
 {  
   "inputPath" : "/nas/ivtmatsim/scenario/raw_input,  
-  "outputPath" : switzerland_1pct,  
-  "inputDownsampling" : 100.0,  
+  "outputPath" : switzerland_10pct,  
+  "inputDownsampling" : 0.1,  
   "outputScenarioScale" : 0.1,  
   "numberOfThreads" : 0,  
   "prefix" : "switzerland_",  
