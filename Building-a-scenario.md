@@ -8,4 +8,5 @@ https://repos2.ivt.ethz.ch/svn/ivt_studies/trunk/baseline2010/
 
 There you can also find the generated populations by Kirill. The directory on NAS also contains additional files, like distributions and quantiles for the location assignment procedure. Eventually, this should also all be streamlined so that they only use the microcensus as an input.
 
-continue ...
+# Making the config
+Start by running MakeSwitzerlandScenarioConfig and give as an argument the output json file (ex. switzerland_make_config.json)
