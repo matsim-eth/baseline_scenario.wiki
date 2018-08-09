@@ -40,7 +40,7 @@ and you should get a default file like this:
 If you want to e.g. generate a 1% scenario, replace the default values to something like this:
 
 {  
-  "inputPath" : /nas/ivtmatsim/scenario/raw_input,  
+  "inputPath" : "/nas/ivtmatsim/scenario/raw_input,  
   "outputPath" : switzerland_1pct,  
   "inputDownsampling" : 100.0,  
   "outputScenarioScale" : 0.1,  
