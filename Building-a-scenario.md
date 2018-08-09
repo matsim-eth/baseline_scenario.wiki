@@ -6,4 +6,6 @@ Eventually, there we should have microcensus etc., but right now it is the initi
 
 https://repos2.ivt.ethz.ch/svn/ivt_studies/trunk/baseline2010/
 
-There you can also find the generated populations by Kirill.
+There you can also find the generated populations by Kirill. The directory on NAS also contains additional files, like distributions and quantiles for the location assignment procedure. Eventually, this should also all be streamlined so that they only use the microcensus as an input.
+
+continue ...
