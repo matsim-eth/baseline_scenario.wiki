@@ -1,4 +1,11 @@
 If running for the entire population, run on server (ifalik, pikelot, etc.)
+First, check you have the correct java version on the server.
+Download (if needed) from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html, copy to server and unzip. Then you should have:
+
+`../jdk1.8.0_181/bin/java -version`  
+`java version "1.8.0_181"`  
+`Java(TM) SE Runtime Environment (build 1.8.0_181-b13)`  
+`Java HotSpot(TM) 64-Bit Server VM (build 25.181-b13, mixed mode)`  
 
 ## Raw input data
 The raw scenario input data is located at
@@ -12,13 +19,7 @@ https://repos2.ivt.ethz.ch/svn/ivt_studies/trunk/baseline2010/
 There you can also find the generated populations by Kirill Müller. The directory on NAS also contains additional files, like distributions and quantiles for the location assignment procedure. Eventually, this should also all be streamlined so that they only use the microcensus as an input.
 
 ## Making the config
-Check you have the correct java version on the server.
-Download (if needed) from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html, copy to server and unzip. Then you should have:
-
-`../jdk1.8.0_181/bin/java -version`  
-`java version "1.8.0_181"`  
-`Java(TM) SE Runtime Environment (build 1.8.0_181-b13)`  
-`Java HotSpot(TM) 64-Bit Server VM (build 25.181-b13, mixed mode)`  
+Copy the baseline_scenario-0.0.1-SNAPSHOT-release.zip to the server and unzip.
 
 Start by running MakeSwitzerlandScenarioConfig and give as an argument the json file (ex. switzerland_make_config.json) you want to output. Type something like:
 
