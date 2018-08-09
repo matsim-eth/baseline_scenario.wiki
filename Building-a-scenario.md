@@ -11,12 +11,12 @@ There you can also find the generated populations by Kirill. The directory on NA
 ## Making the config
 Start by running MakeSwitzerlandScenarioConfig and give as an argument the json file (ex. switzerland_make_config.json) you want to output. You should get something like:
 
-{
-  "inputPath" : null,
-  "outputPath" : null,
-  "inputDownsampling" : 1.0,
-  "outputScenarioScale" : 1.0,
-  "numberOfThreads" : 0,
-  "prefix" : "switzerland_",
-  "performIterativeLocationChoice" : false
-}
+{ \n
+  "inputPath" : null, \n
+  "outputPath" : null, \n
+  "inputDownsampling" : 1.0, \n
+  "outputScenarioScale" : 1.0, \n
+  "numberOfThreads" : 0, \n
+  "prefix" : "switzerland_", \n
+  "performIterativeLocationChoice" : false \n
+} \n
