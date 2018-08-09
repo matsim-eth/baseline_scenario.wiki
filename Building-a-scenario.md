@@ -1,6 +1,6 @@
 The raw scenario input data is located at
 
-   `/nas/ivtmatsim/scenarario/raw_input` DOESNT WORK YET
+   `/nas/ivtmatsim/scenario/raw_input`
 
 Eventually, there we should have microcensus etc., but right now it is the initial population from Kirill. These files are also generated, the "bare" raw data sources can be found on subversion: 
 
