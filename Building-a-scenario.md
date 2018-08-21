@@ -54,3 +54,11 @@ If you want to e.g. generate a 10% scenario, replace the default values to somet
 Now run MakeSwitzerlandScenario and give as an argument the json file you just modified:
 
 `java -cp baseline_scenario-0.0.1-SNAPSHOT/baseline_scenario-0.0.1-SNAPSHOT.jar:baseline_scenario-0.0.1-SNAPSHOT/libs/* ch.ethz.matsim.baseline_scenario.MakeSwitzerlandScenario switzerland_make_config.json`
+
+## Running your scenario
+To run your scenario, you will need to provide the path to the config file of your recently created Switzerland scenario. You likely will want to specify the output folder for your simulations.
+Therefore, type something like:
+
+`java -Xmx50g -cp baseline_scenario-0.0.1-SNAPSHOT/baseline_scenario-0.0.1-SNAPSHOT.jar:baseline_scenario-0.0.1-SNAPSHOT/libs/* ch.ethz.matsim.baseline_scenario.RunSwitzerlandScenario scenario_folder/switzerland_config.xml --config:controler.outputDirectory simulation_output_folder`
+
+
