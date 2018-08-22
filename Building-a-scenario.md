@@ -36,7 +36,7 @@ and you should get a default file like this:
   "prefix" : "switzerland_",  
   "performIterativeLocationChoice" : false,  
   
-  "includeFreight" : true,  
+  "includeFreight" : false,  
   "freightConfig" : {  
     "randomSeed" : 0,  
     "cumulativeDepartureProbabilityPath" : null,  
@@ -52,30 +52,31 @@ and you should get a default file like this:
 
 ## Making the scenario
 To actually make a scenario, you will need to modify the json file you just created.
-If you want to e.g. generate a 10% scenario, replace the default values to something like this:
+If you want to e.g. generate a 10% scenario, replace the default values in the main section to something like this:
 
-{  
-  "inputPath" : "/nas/ivtmatsim/scenario/raw_input",  
-  "outputPath" : "switzerland_10pct",  
-  "inputDownsampling" : 0.1,  
-  "outputScenarioScale" : 0.1,  
-  "numberOfThreads" : 0,  
-  "prefix" : "switzerland_",  
-  "performIterativeLocationChoice" : false  
-  
-  "includeFreight" : true,  
-  "freightConfig" : {  
-    "randomSeed" : 0,  
-    "cumulativeDepartureProbabilityPath" : "freight/cumulative_probability_freight_departure_time.csv",  
-    "zoneCoordinatesPath" : "freight/switzerland_zone_coordinates.csv",  
-    "zoneRadius" : 1000,  
-    "freightVehiclesPaths" : {  
-      "UtilityVehicle" : "freight/utility_vehicles.csv",  
-      "Truck" : "freight/trucks.csv",  
-      "TractorTrailer" : "freight/tractor_trailers.csv"  
-    }  
+"inputPath" : "/nas/ivtmatsim/scenario/raw_input",  
+"outputPath" : "switzerland_10pct",  
+"inputDownsampling" : 0.1,  
+"outputScenarioScale" : 0.1,  
+"numberOfThreads" : 0,  
+"prefix" : "switzerland_",  
+"performIterativeLocationChoice" : false  
+
+### Freight
+You may also choose to include freight in your scenario. To do so, change the includeFreight flag to true and replace the other default values to something like this:
+
+"includeFreight" : true,  
+"freightConfig" : {  
+  "randomSeed" : 0,  
+  "cumulativeDepartureProbabilityPath" : "freight/cumulative_probability_freight_departure_time.csv",  
+  "zoneCoordinatesPath" : "freight/switzerland_zone_coordinates.csv",  
+  "zoneRadius" : 1000,  
+  "freightVehiclesPaths" : {  
+    "UtilityVehicle" : "freight/utility_vehicles.csv",  
+    "Truck" : "freight/trucks.csv",  
+    "TractorTrailer" : "freight/tractor_trailers.csv"  
   }  
-} 
+}   
 
 Now run MakeSwitzerlandScenario and give as an argument the json file you just modified:
 
