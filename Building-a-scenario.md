@@ -71,7 +71,7 @@ If you want to e.g. generate a 10% scenario, replace the default values to somet
     "zoneRadius" : 1000,  
     "freightVehiclesPaths" : {  
       "UtilityVehicle" : "freight/utility_vehicles.csv",  
-      "Truck" : "freight/trucks.csv",
+      "Truck" : "freight/trucks.csv",  
       "TractorTrailer" : "freight/tractor_trailers.csv", 
     }  
   }  
