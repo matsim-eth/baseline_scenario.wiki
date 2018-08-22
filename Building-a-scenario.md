@@ -27,15 +27,27 @@ Start by running MakeSwitzerlandScenarioConfig and give as an argument the name 
 
 and you should get a default file like this:
 
-{  
-  "inputPath" : null,  
-  "outputPath" : null,  
-  "inputDownsampling" : 1.0,  
-  "outputScenarioScale" : 1.0,  
-  "numberOfThreads" : 0,  
-  "prefix" : "switzerland_",  
-  "performIterativeLocationChoice" : false  
-} 
+{
+  "inputPath" : null,
+  "outputPath" : null,
+  "inputDownsampling" : 1.0,
+  "outputScenarioScale" : 1.0,
+  "numberOfThreads" : 0,
+  "prefix" : "switzerland_",
+  "performIterativeLocationChoice" : false,
+  "includeFreight" : true,
+  "freightConfig" : {
+    "randomSeed" : 0,
+    "cumulativeDepartureProbabilityPath" : null,
+    "zoneCoordinatesPath" : null,
+    "zoneRadius" : 1000,
+    "freightVehiclesPaths" : {
+      "freightType1" : "path1",
+      "freightType2" : "path2"
+    }
+  }
+}
+ 
 
 ## Making the scenario
 To actually make a scenario, you will need to modify the json file you just created.
