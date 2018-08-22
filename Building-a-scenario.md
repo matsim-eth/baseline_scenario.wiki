@@ -72,7 +72,7 @@ If you want to e.g. generate a 10% scenario, replace the default values to somet
     "freightVehiclesPaths" : {  
       "UtilityVehicle" : "freight/utility_vehicles.csv",  
       "Truck" : "freight/trucks.csv",  
-      "TractorTrailer" : "freight/tractor_trailers.csv", 
+      "TractorTrailer" : "freight/tractor_trailers.csv"  
     }  
   }  
 } 
