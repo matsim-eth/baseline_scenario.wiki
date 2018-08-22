@@ -52,7 +52,7 @@ and you should get a default file like this:
 
 ## Making the scenario
 To actually make a scenario, you will need to modify the json file you just created.
-If you want to e.g. generate a 10% scenario, replace the default values in the main section to something like this:
+If you want to e.g. generate a 10% scenario, replace the default values in the first section to something like this:
 
 "inputPath" : "/nas/ivtmatsim/scenario/raw_input",  
 "outputPath" : "switzerland_10pct",  
@@ -78,6 +78,7 @@ You may also choose to include freight in your scenario. To do so, change the in
   }  
 }   
 
+### Running MakeSwitzerlandScenario
 Now run MakeSwitzerlandScenario and give as an argument the json file you just modified:
 
 `java -cp baseline_scenario-0.0.1-SNAPSHOT/baseline_scenario-0.0.1-SNAPSHOT.jar:baseline_scenario-0.0.1-SNAPSHOT/libs/* ch.ethz.matsim.baseline_scenario.MakeSwitzerlandScenario switzerland_make_config.json`
